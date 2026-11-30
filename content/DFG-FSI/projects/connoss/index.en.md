@@ -38,9 +38,6 @@ __ConnOSS (Connected Open-Source Software)__
 - [GESIS Leibniz Institute for the Social Sciences](https://www.gesis.org/)
   - Brigitte Mathiak (PI)
   - Lu Gan
-- [OFFIS Institute for Information Technology](https://www.offis.de/)
-  - Julia Köhlke
-  - Aida Jafarbigloo
 - [Carl von Ossietzky Universität Oldenburg](https://www.uni-oldenburg.de/)
   - Astrid Nieße (PI)
   - Aida Jafarbigloo
