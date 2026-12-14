@@ -17,7 +17,7 @@ enableRobotsTXT = true
 summaryLength = 0
 
 buildDrafts = false
-buildFuture = false
+buildFuture = true # Set to true so we can more easily announce future events with their appropriate date
 
 enableEmoji = true
 
