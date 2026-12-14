@@ -1,6 +1,6 @@
 ---
 title: "Research Software Day 2027 Berlin & Brandenburg"
-date: 2027-06-14
+date: 2026-12-13
 groupByYear: false
 showDate: true
 hero: false
